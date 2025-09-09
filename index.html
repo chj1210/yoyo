@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>柚柚班農場 - 台南麻豆老欉文旦</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-bg {
+            background-image: url('https://www.juliang.com.tw/yoyoclass/img/banner.webp');
+            background-size: cover;
+            background-position: center;
+        }
+        /* 讓錨點跳轉時，考慮到固定導覽列的高度 */
+        section {
+            scroll-margin-top: 64px;
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800">
+
+    <!-- Header / Navigation Bar -->
+    <header id="header" class="bg-white/80 backdrop-blur-md shadow-md fixed top-0 left-0 right-0 z-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex-shrink-0">
+                    <a href="#home" class="text-2xl font-bold text-green-800">柚柚班農場</a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#about" class="text-stone-600 hover:bg-green-700 hover:text-white px-3 py-2 rounded-md text-sm font-medium">關於我們</a>
+                        <a href="#products" class="text-stone-600 hover:bg-green-700 hover:text-white px-3 py-2 rounded-md text-sm font-medium">產品介紹</a>
+                        <a href="#order" class="text-stone-600 hover:bg-green-700 hover:text-white px-3 py-2 rounded-md text-sm font-medium">線上訂購</a>
+                        <a href="#contact" class="text-stone-600 hover:bg-green-700 hover:text-white px-3 py-2 rounded-md text-sm font-medium">聯絡資訊</a>
+                    </div>
+                </div>
+                <div class="-mr-2 flex md:hidden">
+                    <button id="mobile-menu-button" type="button" class="bg-green-800 inline-flex items-center justify-center p-2 rounded-md text-white hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-green-800 focus:ring-white" aria-controls="mobile-menu" aria-expanded="false">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                        <svg class="hidden h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="md:hidden hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#about" class="text-stone-600 hover:bg-green-700 hover:text-white block px-3 py-2 rounded-md text-base font-medium">關於我們</a>
+                <a href="#products" class="text-stone-600 hover:bg-green-700 hover:text-white block px-3 py-2 rounded-md text-base font-medium">產品介紹</a>
+                <a href="#order" class="text-stone-600 hover:bg-green-700 hover:text-white block px-3 py-2 rounded-md text-base font-medium">線上訂購</a>
+                <a href="#contact" class="text-stone-600 hover:bg-green-700 hover:text-white block px-3 py-2 rounded-md text-base font-medium">聯絡資訊</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section 1: Home (Hero) -->
+        <section id="home" class="hero-bg h-screen flex items-center justify-center">
+            <div class="bg-black bg-opacity-40 p-8 rounded-lg text-center">
+                <h1 class="text-4xl md:text-6xl font-bold text-white mb-4">傳承三代的好滋味</h1>
+                <p class="text-xl md:text-2xl text-stone-200 mb-8">來自麻豆謝厝寮的陽光獻禮</p>
+                <a href="#order" class="bg-yellow-500 text-green-900 font-bold py-3 px-8 rounded-full text-lg hover:bg-yellow-400 transition duration-300">
+                    立即預購
+                </a>
+            </div>
+        </section>
+
+        <!-- Section 2: About Us -->
+        <section id="about" class="py-16 sm:py-24 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-green-800">關於我們</h2>
+                    <p class="mt-2 text-lg text-stone-600">與土地共生，用心呵護每一顆果實</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-4">
+                        <p class="text-stone-700 leading-relaxed">
+                            「柚柚班農場」位於文旦的故鄉—台南麻豆，這裡的陽光、土壤與代代相傳的經驗，造就了麻豆文旦獨一無二的風味。我們是傳承三代的果農，始終堅持友善土地的草生栽培方式，不使用除草劑，讓果園生態自然平衡。
+                        </p>
+                        <p class="text-stone-700 leading-relaxed">
+                            對我們來說，每一顆文旦都是大自然的恩賜。從剪枝、施肥到採收，每一步驟都親力親為，用心呵護。我們相信，只有健康的土地，才能孕育出最甜美、最安心的果實。誠摯邀請您，一同品嚐這份來自土地的純粹滋味。
+                        </p>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <img src="https://www.juliang.com.tw/yoyoclass/img/Old-Master_01.webp?text=豐收喜悅" alt="豐收喜悅" class="rounded-lg shadow-lg aspect-w-3 aspect-h-2 object-cover">
+                        <img src="https://www.juliang.com.tw/yoyoclass/img/about1.webp?text=文旦樹" alt="文旦樹" class="rounded-lg shadow-lg aspect-w-3 aspect-h-2 object-cover">
+                        <img src="https://www.juliang.com.tw/yoyoclass/img/about3.webp?text=農場主人2" alt="農場主人2" class="rounded-lg shadow-lg aspect-w-3 aspect-h-2 object-cover">
+                        <img src="https://www.juliang.com.tw/yoyoclass/img/about2.webp?text=農場主人" alt="農場主人" class="rounded-lg shadow-lg aspect-w-3 aspect-h-2 object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Products -->
+        <section id="products" class="py-16 sm:py-24">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-green-800">產品介紹</h2>
+                    <p class="mt-2 text-lg text-stone-600">老欉的堅持，獻給懂吃的您</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <!-- Product Card 1 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                        <img src="https://www.juliang.com.tw/yoyoclass/img/product4.webp?text=特級文旦禮盒+10斤" alt="10斤裝文旦禮盒" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-green-800">【特級文旦禮盒】10斤裝</h3>
+                            <p class="text-2xl font-bold text-yellow-600 mt-2">$650元</p>
+                            <ul class="mt-4 space-y-2 text-stone-600">
+                                <li>✓ 果肉細緻多汁，甜中帶酸</li>
+                                <li>✓ 風味濃郁，喉韻回甘</li>
+                                <li>✓ 送禮大方，家庭分享首選</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- Product Card 2 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                        <img src="https://www.juliang.com.tw/yoyoclass/img/product3.webp?text=特級文旦禮盒+5斤" alt="5斤裝文旦禮盒" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-green-800">【特級文旦禮盒】5斤裝</h3>
+                            <p class="text-2xl font-bold text-yellow-600 mt-2">$350元</p>
+                            <ul class="mt-4 space-y-2 text-stone-600">
+                                <li>✓ 精巧包裝，適合小家庭</li>
+                                <li>✓ 品嚐老欉風味無負擔</li>
+                                <li>✓ 中秋伴手禮最佳選擇</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-12 bg-green-50 p-6 rounded-lg max-w-4xl mx-auto">
+                    <h4 class="font-bold text-lg text-green-800">文旦保存小撇步</h4>
+                    <p class="mt-2 text-stone-700">收到文旦後，請將其從箱中取出，置於室內通風處。剛採收的文旦表皮呈青綠色，經過7-10天的「辭水」後，表皮會轉為黃綠色且略為縮皺，此時果肉會變得更加柔軟多汁，甜度也會更高，是最佳賞味時機！</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Order Online -->
+        <section id="order" class="py-16 sm:py-24 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-green-800">年度文旦線上預購單</h2>
+                    <p class="mt-2 text-lg text-stone-600">感謝您的支持，請填寫以下表單完成預購</p>
+                </div>
+                <div class="max-w-3xl mx-auto bg-stone-50 p-8 rounded-lg shadow-md">
+                    <!-- Order process and bank info -->
+                    <div class="mb-8 p-4 border-l-4 border-yellow-500 bg-yellow-50">
+                        <h3 class="font-bold text-lg text-yellow-800">訂購流程</h3>
+                        <ol class="list-decimal list-inside mt-2 space-y-1 text-yellow-900">
+                            <li>填寫並提交此預購表單。</li>
+                            <li>請於三日內完成匯款，並透過官方LINE或電話告知姓名及匯款帳號後五碼。</li>
+                            <li>我們確認款項後，將依訂單順序，在採收期安排出貨，並以Email通知您。</li>
+                        </ol>
+                    </div>
+                    <div class="mb-8 p-4 border-l-4 border-green-500 bg-green-50">
+                        <h3 class="font-bold text-lg text-green-800">匯款資訊</h3>
+                        <ul class="mt-2 space-y-1 text-green-900">
+                            <li><strong>銀行：</strong>華南銀行(代碼 008)</li>
+                            <li><strong>分行：</strong>麻豆分行</li>
+                            <li><strong>戶名：</strong>李芷庭</li>
+                            <li><strong>帳號：</strong>621-20-100251-2 </li>
+                        </ul>
+                    </div>
+
+                    <!-- Simulated Google Form -->
+                    <form id="orderForm" class="space-y-6">
+                        <!-- Contact Info -->
+                        <div>
+                            <label for="orderName" class="block text-sm font-medium text-stone-700">訂購人姓名</label>
+                            <input type="text" name="orderName" id="orderName" required class="mt-1 block w-full rounded-md border-stone-300 shadow-sm focus:border-green-500 focus:ring-green-500">
+                        </div>
+                        <div>
+                            <label for="orderPhone" class="block text-sm font-medium text-stone-700">聯絡電話</label>
+                            <input type="tel" name="orderPhone" id="orderPhone" required class="mt-1 block w-full rounded-md border-stone-300 shadow-sm focus:border-green-500 focus:ring-green-500">
+                        </div>
+                        <div>
+                            <label for="orderEmail" class="block text-sm font-medium text-stone-700">Email</label>
+                            <input type="email" name="orderEmail" id="orderEmail" required class="mt-1 block w-full rounded-md border-stone-300 shadow-sm focus:border-green-500 focus:ring-green-500">
+                        </div>
+
+                        <!-- Product Selection -->
+                        <div>
+                            <span class="block text-sm font-medium text-stone-700">選擇產品與數量</span>
+                            <div class="mt-2 space-y-2">
+                                <div class="flex items-center justify-between">
+                                    <label for="product1" class="text-stone-700">【特級文旦禮盒】10斤裝 / $650元</label>
+                                    <input type="number" id="product1" name="product1" min="0" value="0" class="w-20 rounded-md border-stone-300 shadow-sm focus:border-green-500 focus:ring-green-500 text-center">
+                                </div>
+                                <div class="flex items-center justify-between">
+                                    <label for="product2" class="text-stone-700">【特級文旦禮盒】5斤裝 / $350元</label>
+                                    <input type="number" id="product2" name="product2" min="0" value="0" class="w-20 rounded-md border-stone-300 shadow-sm focus:border-green-500 focus:ring-green-500 text-center">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Shipping Method -->
+                        <div>
+                            <span class="block text-sm font-medium text-stone-700">送貨方式 (運費$100元，滿$2000元免運)</span>
+                            <div class="mt-2 space-y-2">
+                                <div class="flex items-center">
+                                    <input id="shipping_delivery" name="shipping" type="radio" value="delivery" checked class="focus:ring-green-500 h-4 w-4 text-green-600 border-stone-300">
+                                    <label for="shipping_delivery" class="ml-3 block text-sm text-stone-700">宅配到府</label>
+                                </div>
+                                <div class="flex items-center">
+                                    <input id="shipping_pickup" name="shipping" type="radio" value="pickup" class="focus:ring-green-500 h-4 w-4 text-green-600 border-stone-300">
+                                    <label for="shipping_pickup" class="ml-3 block text-sm text-stone-700">農場自取</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Delivery Info -->
+                        <div id="deliveryInfo" class="space-y-6">
+                             <div>
+                                <label for="receiverName" class="block text-sm font-medium text-stone-700">收件人姓名</label>
+                                <input type="text" name="receiverName" id="receiverName" class="mt-1 block w-full rounded-md border-stone-300 shadow-sm focus:border-green-500 focus:ring-green-500">
+                            </div>
+                             <div>
+                                <label for="receiverPhone" class="block text-sm font-medium text-stone-700">收件人電話</label>
+                                <input type="tel" name="receiverPhone" id="receiverPhone" class="mt-1 block w-full rounded-md border-stone-300 shadow-sm focus:border-green-500 focus:ring-green-500">
+                            </div>
+                            <div>
+                                <label for="receiverAddress" class="block text-sm font-medium text-stone-700">收件地址</label>
+                                <input type="text" name="receiverAddress" id="receiverAddress" class="mt-1 block w-full rounded-md border-stone-300 shadow-sm focus:border-green-500 focus:ring-green-500">
+                            </div>
+                            <div>
+                                <span class="block text-sm font-medium text-stone-700">預計到貨時段</span>
+                                <div class="mt-2 flex space-x-4">
+                                    <div class="flex items-center">
+                                        <input id="time_am" name="delivery_time" type="radio" value="am" checked class="focus:ring-green-500 h-4 w-4 text-green-600 border-stone-300">
+                                        <label for="time_am" class="ml-2 block text-sm text-stone-700">上午 (9-12時)</label>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <input id="time_pm" name="delivery_time" type="radio" value="pm" class="focus:ring-green-500 h-4 w-4 text-green-600 border-stone-300">
+                                        <label for="time_pm" class="ml-2 block text-sm text-stone-700">下午 (13-18時)</label>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <input id="time_any" name="delivery_time" type="radio" value="any" class="focus:ring-green-500 h-4 w-4 text-green-600 border-stone-300">
+                                        <label for="time_any" class="ml-2 block text-sm text-stone-700">不指定</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Payment and Remarks -->
+                        <div>
+                            <label for="paymentInfo" class="block text-sm font-medium text-stone-700">匯款帳號後五碼</label>
+                            <input type="text" name="paymentInfo" id="paymentInfo" class="mt-1 block w-full rounded-md border-stone-300 shadow-sm focus:border-green-500 focus:ring-green-500">
+                        </div>
+                        <div>
+                            <label for="remarks" class="block text-sm font-medium text-stone-700">備註事項</label>
+                            <textarea id="remarks" name="remarks" rows="3" class="mt-1 block w-full rounded-md border-stone-300 shadow-sm focus:border-green-500 focus:ring-green-500"></textarea>
+                        </div>
+                        
+                        <!-- Agreement -->
+                        <div class="flex items-start">
+                            <div class="flex items-center h-5">
+                                <input id="agreement" name="agreement" type="checkbox" required class="focus:ring-green-500 h-4 w-4 text-green-600 border-stone-300 rounded">
+                            </div>
+                            <div class="ml-3 text-sm">
+                                <label for="agreement" class="font-medium text-stone-700">我已詳閱訂購說明，並同意相關內容。</label>
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <div>
+                            <button type="submit" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-md shadow-sm text-lg font-medium text-white bg-green-700 hover:bg-green-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500">
+                                提交訂單
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Contact -->
+        <section id="contact" class="py-16 sm:py-24">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-green-800">聯絡我們</h2>
+                    <p class="mt-2 text-lg text-stone-600">有任何問題嗎？歡迎隨時與我們聯繫！</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-8 items-start">
+                    <div class="bg-white p-8 rounded-lg shadow-md space-y-4">
+                        <div class="flex items-start">
+                            <svg class="h-6 w-6 text-green-600 mr-3 mt-1 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            <div>
+                                <h4 class="font-bold">農場地址</h4>
+                                <p>台南市麻豆區謝厝寮13-12號</p>
+                            </div>
+                        </div>
+                         <div class="flex items-start">
+                            <svg class="h-6 w-6 text-green-600 mr-3 mt-1 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            <div>
+                                <h4 class="font-bold">聯絡電話</h4>
+                                <p>0912714735 (吳太太)</p>
+                            </div>
+                        </div>
+                         <div class="flex items-start">
+                            <svg class="h-6 w-6 text-green-600 mr-3 mt-1 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                            <div>
+                                <h4 class="font-bold">Email</h4>
+                                <p>chihtingli@yahoo.com.tw</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                           <svg class="h-6 w-6 text-green-600 mr-3 mt-1 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M8.228 9.228c.23-.23.23-.603 0-.832L6.343 6.51c-1.38-1.38-3.62-1.38-5 0a.597.597 0 000 .832l1.885 1.885c.23.23.604.23.832 0l1.157-1.157a.597.597 0 000-.832l-.52-.52c.262-.262.69-.262.952 0l.52.52a.597.597 0 00.832 0l.23-.23zM8.753 15.247c-.23.23-.23.603 0 .832l1.885 1.885c1.38 1.38 3.62 1.38 5 0a.597.597 0 000-.832L13.753 15.247a.597.597 0 00-.832 0l-1.157 1.157a.597.597 0 000 .832l.52.52c-.262.262-.69.262-.952 0l-.52-.52a.597.597 0 00-.832 0l-.23.23zM8.228 12.228a.597.597 0 000 .832l3.543 3.543a.597.597 0 00.832 0l3.543-3.543a.597.597 0 000-.832L12.603 8.685a.597.597 0 00-.832 0L8.228 12.228z"/></svg>
+                           <div>
+                                <h4 class="font-bold">官方LINE</h4>
+                                <p>ID: 0911330112 (加入好友詢問更方便！)</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rounded-lg shadow-md overflow-hidden">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3668.649363842144!2d120.2520006740685!3d23.18274711018357!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x346c827c84432135%3A0x6b10766100a7479c!2zNzIz5Y-w5Y2X5biC6bq16LGG5Y2A6K2U5Yev5beeMTMtMTLomZ8!5e0!3m2!1szh-TW!2stw!4v1724732168923!5m2!1szh-TW!2stw" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-green-800 text-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 text-center">
+            <p>&copy; 2024 柚柚班農場. All Rights Reserved.</p>
+        </div>
+    </footer>
+    
+    <!-- Modal for form submission -->
+    <div id="successModal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+        <div class="bg-white p-8 rounded-lg shadow-xl text-center">
+            <h3 class="text-2xl font-bold text-green-700 mb-4">訂單已成功送出！</h3>
+            <p class="text-stone-600 mb-6">感謝您的預購，請記得於三日內完成匯款喔！</p>
+            <button id="closeModal" class="bg-green-700 text-white font-bold py-2 px-6 rounded-lg hover:bg-green-800">關閉</button>
+        </div>
+    </div>
+
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile menu toggle
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuButton.addEventListener('click', () => {
+                const isExpanded = mobileMenuButton.getAttribute('aria-expanded') === 'true';
+                mobileMenuButton.setAttribute('aria-expanded', !isExpanded);
+                mobileMenu.classList.toggle('hidden');
+                mobileMenuButton.querySelector('svg:first-child').classList.toggle('hidden');
+                mobileMenuButton.querySelector('svg:last-child').classList.toggle('hidden');
+            });
+
+            // Close mobile menu when a link is clicked
+            const navLinks = document.querySelectorAll('#mobile-menu a');
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (!mobileMenu.classList.contains('hidden')) {
+                         mobileMenuButton.click();
+                    }
+                });
+            });
+
+            // Toggle delivery info based on shipping choice
+            const shippingRadios = document.querySelectorAll('input[name="shipping"]');
+            const deliveryInfoDiv = document.getElementById('deliveryInfo');
+            const deliveryInputs = deliveryInfoDiv.querySelectorAll('input');
+
+            function toggleDeliveryInfo() {
+                if (document.getElementById('shipping_delivery').checked) {
+                    deliveryInfoDiv.style.display = 'block';
+                    deliveryInputs.forEach(input => input.required = true);
+                } else {
+                    deliveryInfoDiv.style.display = 'none';
+                    deliveryInputs.forEach(input => input.required = false);
+                }
+            }
+            shippingRadios.forEach(radio => radio.addEventListener('change', toggleDeliveryInfo));
+            // Initial check
+            toggleDeliveryInfo();
+
+            // Form submission simulation
+            const orderForm = document.getElementById('orderForm');
+            const successModal = document.getElementById('successModal');
+            const closeModalButton = document.getElementById('closeModal');
+
+            orderForm.addEventListener('submit', function(e) {
+                e.preventDefault(); // Prevent actual form submission
+                
+                // Basic validation check
+                const quantity1 = parseInt(document.getElementById('product1').value, 10);
+                const quantity2 = parseInt(document.getElementById('product2').value, 10);
+
+                if (quantity1 === 0 && quantity2 === 0) {
+                    alert('請至少選擇一樣產品！');
+                    return;
+                }
+                
+                // Show success modal
+                successModal.style.display = 'flex';
+            });
+
+            closeModalButton.addEventListener('click', function() {
+                successModal.style.display = 'none';
+                orderForm.reset(); // Reset form fields
+                toggleDeliveryInfo(); // Reset delivery info visibility
+            });
+        });
+    </script>
+</body>
+</html>
+
